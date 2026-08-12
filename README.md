@@ -1,4 +1,4 @@
-# Mental Health & Social Media Analytics Project
+social media screen time
 
 This package contains the complete project files for the Mental Health & Social Media Analytics project.
 
