@@ -6,12 +6,12 @@ import seaborn as sns
 import os
 
 st.set_page_config(
-    page_title="Mental Health & Social Media Analytics",
+    page_title="social media screen time",
     page_icon="📊",
     layout="wide"
 )
 
-st.title("📊 Mental Health & Social Media Analytics Dashboard")
+st.title("📊 Social media screen time")
 st.write("Interactive analysis of social media usage, screen time, sleep, anxiety, wellbeing and related factors.")
 
 @st.cache_data
